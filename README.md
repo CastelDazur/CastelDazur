@@ -36,6 +36,12 @@ I build and fix agent setups on Claude Code: agents, hooks with tests, memory be
 
 Details and prices: [castel.studio/agents](https://castel.studio/agents/) · Also on [Upwork](https://www.upwork.com/freelancers/~0144ae237db3e7626d)
 
+### Security checks for websites and APIs
+
+We test sites, shops and APIs with **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine in France, and check every finding by hand. Only with written permission, nothing destructive, findings in CWE, OWASP Top 10:2025 and CVSS 4.0.
+
+Public results and a sample report: [umbra-benchmarks](https://github.com/CastelDazur/umbra-benchmarks) (OWASP Juice Shop 99 of 118, VAmPI 19 findings). From 390 €.
+
 ### Field notes
 
 Measured on one RTX 5090 workstation, with the numbers and what they do not prove.
