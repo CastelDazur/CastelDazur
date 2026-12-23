@@ -38,9 +38,9 @@ Details and prices: [castel.studio/agents](https://castel.studio/agents/) · Als
 
 ### Security checks for websites and APIs
 
-We test sites, shops and APIs with **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine in France, and check every finding by hand. Only with written permission, nothing destructive, findings in CWE, OWASP Top 10:2025 and CVSS 4.0.
+We test sites, shops and APIs with **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine in France, and a person confirms every finding in a paid report. The outside check looks only at what is already public; testing from the inside needs your written permission. Nothing destructive.
 
-Public results and a sample report: [umbra-benchmarks](https://github.com/CastelDazur/umbra-benchmarks) (OWASP Juice Shop 99 of 118, VAmPI 19 findings). From 390 €.
+Public results and a sample report: [umbra-benchmarks](https://github.com/CastelDazur/umbra-benchmarks) (OWASP Juice Shop 99 of 118, VAmPI 19 findings). Start with six commands to [check your own site from the outside](https://github.com/CastelDazur/umbra-benchmarks/blob/main/guides/check-your-site-from-outside.md). Express check free, external diagnosis from 390 €, penetration test from 990 €.
 
 ### Field notes
 
@@ -59,7 +59,7 @@ Measured on one RTX 5090 workstation, with the numbers and what they do not prov
 The reusable pieces live in their own repos. None of them need CastelOS to be useful.
 
 - **[awesome-local-ai](https://github.com/CastelDazur/awesome-local-ai)** is a curated list of tools for running models on your own hardware.
-- **[gpu-memory-guard](https://github.com/CastelDazur/gpu-memory-guard)** stops one process from taking the whole GPU. `pip install gpu-memory-guard`
+- **[gpu-memory-guard](https://github.com/CastelDazur/gpu-memory-guard)** checks free NVIDIA VRAM before you load a model and returns an exit code your scripts can act on. `pip install gpu-memory-guard`
 - **[llm-judge-jury](https://github.com/CastelDazur/llm-judge-jury)** puts several models to a vote on an output instead of trusting one judge.
 - **[qlora-single-gpu-playbook](https://github.com/CastelDazur/qlora-single-gpu-playbook)** is the set of guards that kept my QLoRA runs alive on a single card.
 - **[merge-quantize-keep-mtp](https://github.com/CastelDazur/merge-quantize-keep-mtp)** merges two LoRA adapters by rank and checks that a GGUF actually contains its speculative-decoding (MTP) heads.
